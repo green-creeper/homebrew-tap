@@ -1,6 +1,6 @@
 cask "beadboard" do
-  version "0.1.0"
-  sha256 "70ba80ce00cf7590893de82f946eacbfc70ad8fbb8f357f4e978374b3f6c3fb4"
+  version "0.2.0"
+  sha256 "90b1dc024c91f19f4addb5e4b7390ac7b0b319b76c3ab357ec6c7b3d56f57a2e"
 
   url "https://github.com/green-creeper/beadboard/releases/download/v#{version}/Beadboard-v#{version}-macos-arm64.zip"
   name "Beadboard"
